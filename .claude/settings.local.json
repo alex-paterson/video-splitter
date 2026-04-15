@@ -18,7 +18,9 @@
       "Bash(ls -1 /home/alex/Projects/video-splitter/node_modules/@strands-agents/sdk/dist/src/models/*.d.ts)",
       "Bash(xargs -I {} basename {})",
       "Bash(grep:*)",
-      "Bash(git stash:*)"
+      "Bash(git stash:*)",
+      "Bash(ls -t ~/OBS/*.mkv)",
+      "Bash(ls -t ~/OBS/*.mp4)"
     ]
   }
 }
